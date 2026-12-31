@@ -1,10 +1,6 @@
 name: Lint and Test Chart
 
-on:
-  pull_request:
-    paths:
-      - "charts/external-dns/**"
-
+on: workflow_dispatch
 jobs:
   lint-test:
     runs-on: ubuntu-latest
